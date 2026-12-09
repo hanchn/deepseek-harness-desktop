@@ -60,7 +60,7 @@ proptest = "1"
 # Needed for no-follow private-file handles and atomic replacement of
 # Desktop-owned state. This is already pinned by dsh-sidecar; declare it
 # directly because Rust crates may not rely on transitive dependencies.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Globalization",
   "Win32_Storage_FileSystem",
   "Win32_System_SystemInformation",
